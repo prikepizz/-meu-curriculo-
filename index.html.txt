@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meu Currículo - Priscila Kemerich Pizzutti</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Priscila Kemerich Pizzutti</h1>
+    <button id="toggle-theme" aria-pressed="false">🌙</button>
+    <button id="btn-download">Baixar PDF</button>
+  </header>
+
+  <main>
+    <p>Bem-vinda(o) ao meu currículo online!</p>
+    <p>Você pode baixar meu currículo em PDF clicando no botão acima.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
